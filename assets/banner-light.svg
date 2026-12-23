@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" fill="none">
-  <title>Utteria Labs — AI driven. Human owned.</title>
+  <title>Utteria Labs — Precision software. Human owned.</title>
   <rect width="1280" height="340" rx="20" fill="#FAF9F6"/>
   <defs>
     <radialGradient id="g" cx="50%" cy="0%" r="80%">
@@ -19,7 +19,7 @@
   <text x="156" y="114" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="38" letter-spacing="-0.03em"><tspan fill="#09090B" font-weight="700">Utteria</tspan><tspan dx="9" fill="#52525B" font-weight="400" letter-spacing="-0.02em">Labs</tspan></text>
 
   <!-- Main Tagline -->
-  <text x="68" y="214" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="52" font-weight="700" letter-spacing="-0.035em"><tspan fill="#09090B">AI driven.</tspan><tspan dx="16" fill="#52525B">Human owned.</tspan></text>
+  <text x="68" y="214" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.035em"><tspan fill="#09090B">Precision software.</tspan><tspan dx="16" fill="#52525B">Human owned.</tspan></text>
 
   <!-- Subtitle -->
   <text x="68" y="266" fill="#71717A" font-family="'JetBrains Mono', 'SF Mono', Menlo, monospace" font-size="17" letter-spacing="0.03em">POSTSIDE  ·  PHOTODEW  ·  LOCAL-FIRST SOFTWARE STUDIO  ·  UTTERIA.COM</text>

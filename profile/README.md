@@ -3,17 +3,17 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Utteria/.github/main/assets/banner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Utteria/.github/main/assets/banner-light.svg">
-      <img alt="Utteria Labs — AI driven. Human owned." src="https://raw.githubusercontent.com/Utteria/.github/main/assets/banner-dark.svg" width="100%">
+      <img alt="Utteria Labs — Precision software. Human owned." src="https://raw.githubusercontent.com/Utteria/.github/main/assets/banner-dark.svg" width="100%">
     </picture>
   </a>
 </div>
 
 <br>
 
-**Utteria Labs** is an independent software studio crafting local-first creative applications and human-in-the-loop AI publishing tools for creators and engineering teams worldwide.
+**Utteria Labs** is an independent software studio crafting local-first creative applications and editorial publishing workflow tools for creators and modern teams worldwide.
 
-> **AI accelerates 99% of the execution; humans keep the decisive final 1%.**  
-> *AI creates. You utter.*
+> **Precision software. Human owned.**  
+> *Fast, privacy-first tools that keep your files, workflow, and final say in your hands.*
 
 ---
 
@@ -21,8 +21,8 @@
 
 | Product | Category | Highlights | Link |
 | :--- | :--- | :--- | :--- |
-| **PostSide** | Human-in-the-Loop AI Publishing SaaS | Review inbox, Claude MCP & n8n native, 24h zero-retention media, official X / LinkedIn / Instagram / Threads / Bluesky / TikTok APIs | [postside.io](https://postside.io) |
-| **PhotoDew** | Local-First Browser Photo Editor | 100% manual editing, zero generative AI, native PSD engine, desktop font companion & Chrome extension, 36 languages | [photodew.com](https://photodew.com) |
+| **PostSide** | Editorial Review & Scheduling SaaS | Review inbox, human approval workflows, 24h auto-deleting temporary media, official platform OAuth APIs | [postside.io](https://postside.io) |
+| **PhotoDew** | Local-First Browser Photo Editor | 100% manual editing in your browser, native PSD engine, desktop font companion & Chrome extension, 36 languages | [photodew.com](https://photodew.com) |
 | **Utteria Learn** | Privacy-First Learning | Focused spaced-repetition study utility stored locally on your device | [learn.utteria.com](https://learn.utteria.com) |
 | **Utteria Dictionary** | Offline Reference | Instant local lexical lookup and bilingual reference with zero telemetry | [dictionary.utteria.com](https://dictionary.utteria.com) |
 
@@ -38,9 +38,9 @@
 
 ### Engineering Principles
 
-1. **Human-in-the-Loop** — AI drafts and accelerates; humans always own final creative and publishing decisions.
-2. **Privacy by Architecture** — Local-first computation by default and automated 24-hour media purging on cloud workflows.
-3. **Direct & Sustainable** — Funded purely by transparent software subscriptions. No ads, no data brokerage, no model training on user content.
+1. **Human Approval by Default** — Clear review workflows so nothing ships or publishes without explicit human sign-off.
+2. **Privacy by Architecture** — Local-first computation by default and automatic 24-hour deletion of temporary cloud media.
+3. **Direct & Sustainable** — Funded purely by transparent software subscriptions. No ads, no data brokerage.
 
 ---
 
