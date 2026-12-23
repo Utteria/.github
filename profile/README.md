@@ -40,7 +40,7 @@
 
 1. **Human Approval by Default** — Clear review workflows so nothing ships or publishes without explicit human sign-off.
 2. **Privacy by Architecture** — Local-first computation by default and automatic 24-hour deletion of temporary cloud media.
-3. **Direct & Sustainable** — Funded purely by transparent software subscriptions. No third-party ads, and we never sell user data.
+3. **Direct & Sustainable** — Funded by transparent subscriptions on our team SaaS products (such as PostSide), while keeping PhotoDew and our local utilities 100% free forever — no third-party ads, and we never sell user data.
 
 ---
 
